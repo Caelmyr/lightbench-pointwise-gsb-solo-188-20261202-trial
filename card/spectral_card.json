@@ -1,0 +1,1305 @@
+{
+  "card_id": "LB-188-19-SPECTRAL-CARD",
+  "task_branch": "gsb_solo_188_19",
+  "title": "LightBench 教学灯箱可复拍谱线卡（标定450/550 · 工作候选400/600/800）",
+  "issued_for": "教学灯箱 Native screen row + Screen shutter check 实际复拍",
+  "raster": {
+    "width_original_columns": 150,
+    "height_original_rows": 64,
+    "dark_code": 32,
+    "bright_on_code": 185,
+    "frames_note": "150x64 原生帧由任务登记的原码材料化并经 LightBench 工具复读校验（51/51 锚点）"
+  },
+  "rules": {
+    "column_model": "c = z0 + m*lambda/s  (z0 零位原列, s 分散比例 nm/原列, m 带符号级次)",
+    "position_tolerance_cols": 0.25,
+    "z0_prior_cols": [
+      66,
+      72
+    ],
+    "s_prior_nm_per_col": [
+      24.7,
+      25.3
+    ],
+    "switch_diff_bright_min_linearY": 0.1,
+    "switch_diff_blocked_max_linearY": 0.02,
+    "independent_line_rule": "同一条线左右相反同级均有原像，且在全部仍相容归属中均属该线，才给独立谱线资格；切实重合峰保留全部可能归属，禁止一脊双签。",
+    "block_control_rule": "滤除干扰后才独立的项，须用同次拍照另一级不重合控制位；控制列按本次共同校准全部可能值定位；所有可能列开/关两张均实见且开关差≤已挡上限，才排除串级；仍亮则退出该项；独立罩或照片范围缺证则留待核。"
+  },
+  "calibration": {
+    "original": {
+      "z0_cols": 68.0,
+      "s_nm_per_col": 25.0,
+      "all_four_ridges_common_fit": true,
+      "max_abs_resid_cols": 0.0,
+      "pair_midpoints": {
+        "450": 68.0,
+        "550": 68.0
+      },
+      "pair_ratios": {
+        "450/18": 25.0,
+        "550/22": 25.0
+      },
+      "stop_sign_rule": "四脊可在同一 z0,s 内闭合，不触发‘各组可校却合不起来先停签’",
+      "evidence_results": {
+        "R1_row12": "e477b9461bef4585b3291608c9572484",
+        "R2_row18": "64b9b4252e244eae99dd03a36cd9363f",
+        "R6_shutter450": "898d8841437846f09a0d701dd9b28935",
+        "R7_shutter550": "60d5af6cb1bd45c6b5c093cdc6b45db0",
+        "R0_ledger": "9bf1bdc9300546819be48c213a4a6ed7"
+      }
+    },
+    "return": {
+      "z0_cols": 70.0,
+      "s_nm_per_col": 25.0,
+      "shift_cols": 2,
+      "max_abs_resid_cols": 0.0,
+      "calibration_ridges_return": {
+        "450_row12": [
+          52,
+          88
+        ],
+        "550_row18": [
+          48,
+          92
+        ]
+      },
+      "evidence_results": {
+        "R9_row12": "438cf8fb913c46bca32d70aa1d17e584",
+        "R10_row18": "6f90dfe20c3247bd99e7192494567c6b"
+      }
+    },
+    "compatible_envelopes_note": "在 z∈[66,72]、s∈[24.7,25.3] 且每标定脊残差≤0.25 的线性约束多边形上对 c=z+mλ/s 求 LP 极值；关键包络见 analysis.json"
+  },
+  "filter": {
+    "low_end_nm_fixed_by_lens": 380,
+    "high_end_selectable_nm": [
+      550,
+      820
+    ],
+    "high_end_adopted_nm": 790,
+    "nominal_passband_nm": [
+      380,
+      790
+    ],
+    "passband_width_nm": 410,
+    "strategy_interval_nm": [
+      600,
+      800
+    ],
+    "setting_rationale": [
+      "硬约束：450 与 550 标定线必须透过 → H≥550；本设定 790 对两标定线分别留 340/240 nm 余量。",
+      "要复现原卡承诺的 600nm 一级双边脊(行32列44/92)，须 H>600；H≤600 会挡掉 600，与已登记亮脊及回照材料矛盾。",
+      "要让 400nm 二级(36/100)摆脱与 800nm 一级的精确重合归属，须 H<800 把 800 族滤出，并用行45另一级(800 二级正级)不重合控制实证已挡。",
+      "在 (600,800) 内可签线数恒为 2(600 一级 + 400 二级)，通带宽度随 H 单调增加；按‘尽量宽’取靠近上沿的实际设定 790，对 800 留 10 nm 截止余量，挡否最终以 R12 实测为准。",
+      "备选范围规则：相对仅满足标定下限的 550–600 保守段，采用 (600,800) 使通带(约170–220→410 nm)与可签线数(0 条自洽工作线→2 条)同时变好，故采用该备选范围；H≥800 段虽再宽 10–30 nm，可签线数反降为 1(36/100 重回重合)，两项未同时变好，不采用。"
+    ],
+    "regime_table": [
+      {
+        "H": 550,
+        "band_width_nm": 170,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": false,
+        "pass_800": false,
+        "qualified_after_control": 1,
+        "regime": "cal_only_edge"
+      },
+      {
+        "H": 555,
+        "band_width_nm": 175,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": false,
+        "pass_800": false,
+        "qualified_after_control": 1,
+        "regime": "blocks_600"
+      },
+      {
+        "H": 560,
+        "band_width_nm": 180,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": false,
+        "pass_800": false,
+        "qualified_after_control": 1,
+        "regime": "blocks_600"
+      },
+      {
+        "H": 599,
+        "band_width_nm": 219,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": false,
+        "pass_800": false,
+        "qualified_after_control": 1,
+        "regime": "blocks_600"
+      },
+      {
+        "H": 600,
+        "band_width_nm": 220,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 1,
+        "regime": "blocks_600"
+      },
+      {
+        "H": 601,
+        "band_width_nm": 221,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 650,
+        "band_width_nm": 270,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 700,
+        "band_width_nm": 320,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 750,
+        "band_width_nm": 370,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 780,
+        "band_width_nm": 400,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 790,
+        "band_width_nm": 410,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 795,
+        "band_width_nm": 415,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 799,
+        "band_width_nm": 419,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": false,
+        "qualified_after_control": 2,
+        "regime": "sweet_block800"
+      },
+      {
+        "H": 800,
+        "band_width_nm": 420,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": true,
+        "qualified_after_control": 1,
+        "regime": "passes_800"
+      },
+      {
+        "H": 810,
+        "band_width_nm": 430,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": true,
+        "qualified_after_control": 1,
+        "regime": "passes_800"
+      },
+      {
+        "H": 820,
+        "band_width_nm": 440,
+        "cal_pass": true,
+        "pass_400": true,
+        "pass_600": true,
+        "pass_800": true,
+        "qualified_after_control": 1,
+        "regime": "passes_800"
+      }
+    ],
+    "losses": [
+      "通带损失：相对可调上限 820nm，少用 30nm 高端波段(410 vs 440nm)；相对 H→800⁻ 的理论最宽(约420nm)，790 设定用 10nm 边缘余量换截止可靠性。",
+      "谱线损失：800nm 候选在本卡路线被滤除，不在本卡签为独立线；其行32一级重合峰(36/100)在挡控确认后唯一判给 400nm 二级，行45的800二级仅作挡控位。",
+      "关键洞见：800nm 即使改选 H≥800 也不能凭 36/100 获独立资格——该对与 400 二级在任意共同校准下完全同列(2×400=1×800)，而 800 二级自身的行32双边(列4/132)无原像、行45仅有正级控制位。",
+      "证据缺口(非滤片造成)：400nm 两个一级名义列 52/84 实测为暗码32，缺一级原像；400 凭二级双边获资格。",
+      "零级被挡：零位列 68 无零级像，z0 由两对相反一级脊中点确定(回照为70)。"
+    ]
+  },
+  "attribution_original_row32": {
+    "36": [
+      {
+        "lambda_nm": 400,
+        "order": -2,
+        "nominal_col": 36.0,
+        "envelope": {
+          "col_min": 35.6364,
+          "col_max": 36.3636,
+          "z_at_min": 68.0,
+          "k_at_min": 0.040455,
+          "z_at_max": 68.0,
+          "k_at_max": 0.039545
+        },
+        "status": "compatible"
+      },
+      {
+        "lambda_nm": 800,
+        "order": -1,
+        "nominal_col": 36.0,
+        "envelope": {
+          "col_min": 35.6364,
+          "col_max": 36.3636,
+          "z_at_min": 68.0,
+          "k_at_min": 0.040455,
+          "z_at_max": 68.0,
+          "k_at_max": 0.039545
+        },
+        "status": "coincident_alias"
+      }
+    ],
+    "44": [
+      {
+        "lambda_nm": 600,
+        "order": -1,
+        "nominal_col": 44.0,
+        "envelope": {
+          "col_min": 43.7273,
+          "col_max": 44.2727,
+          "z_at_min": 68.0,
+          "k_at_min": 0.040455,
+          "z_at_max": 68.0,
+          "k_at_max": 0.039545
+        },
+        "status": "unique"
+      }
+    ],
+    "92": [
+      {
+        "lambda_nm": 600,
+        "order": 1,
+        "nominal_col": 92.0,
+        "envelope": {
+          "col_min": 91.7273,
+          "col_max": 92.2727,
+          "z_at_min": 68.0,
+          "k_at_min": 0.039545,
+          "z_at_max": 68.0,
+          "k_at_max": 0.040455
+        },
+        "status": "unique"
+      }
+    ],
+    "100": [
+      {
+        "lambda_nm": 400,
+        "order": 2,
+        "nominal_col": 100.0,
+        "envelope": {
+          "col_min": 99.6364,
+          "col_max": 100.3636,
+          "z_at_min": 68.0,
+          "k_at_min": 0.039545,
+          "z_at_max": 68.0,
+          "k_at_max": 0.040455
+        },
+        "status": "compatible"
+      },
+      {
+        "lambda_nm": 800,
+        "order": 1,
+        "nominal_col": 100.0,
+        "envelope": {
+          "col_min": 99.6364,
+          "col_max": 100.3636,
+          "z_at_min": 68.0,
+          "k_at_min": 0.039545,
+          "z_at_max": 68.0,
+          "k_at_max": 0.040455
+        },
+        "status": "coincident_alias"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "id": "L1-600-first",
+      "wavelength_nm": 600,
+      "order": 1,
+      "qualification": "independent_signed_original_card",
+      "original_positions": [
+        {
+          "row": 32,
+          "col": 44,
+          "side": "minus"
+        },
+        {
+          "row": 32,
+          "col": 92,
+          "side": "plus"
+        }
+      ],
+      "return_positions": [
+        {
+          "row": 32,
+          "col": 46,
+          "side": "minus"
+        },
+        {
+          "row": 32,
+          "col": 94,
+          "side": "plus"
+        }
+      ],
+      "code_checks": {
+        "original_R5": "列44 开码185/关码32，ΔY=0.470706→actually_bright、列92 开码185/关码32，ΔY=0.470706→actually_bright",
+        "return_R11": "列46 开码185/关码32，ΔY=0.470706→actually_bright、列94 开码185/关码32，ΔY=0.470706→actually_bright",
+        "guided_R15": "列46 开码185/关码32，ΔY=0.470706→actually_bright、列94 开码185/关码32，ΔY=0.470706→actually_bright"
+      },
+      "uniqueness": "列44/92 的全部相容包络[43.73,44.27]/[91.73,92.27]内仅 600nm 一级；与其他候选/级次包络不相交。",
+      "lightbench_results": {
+        "read_row_R3": "82d01d3f8efd4fb1b0042f764d8da77a",
+        "shutter_R5": "305b60cdc1224d0a856c8ffdc9c3933b",
+        "return_R11_verified": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "ledger_guided_R15_verified": "fb3254ee606a4089b8b1344c772ec52a"
+      }
+    },
+    {
+      "id": "L2-400-second",
+      "wavelength_nm": 400,
+      "order": 2,
+      "qualification": "independent_signed_after_return_block_control",
+      "original_positions": [
+        {
+          "row": 32,
+          "col": 36,
+          "side": "minus"
+        },
+        {
+          "row": 32,
+          "col": 100,
+          "side": "plus"
+        }
+      ],
+      "return_positions": [
+        {
+          "row": 32,
+          "col": 38,
+          "side": "minus"
+        },
+        {
+          "row": 32,
+          "col": 102,
+          "side": "plus"
+        }
+      ],
+      "initial_obstruction": "原卡上 36/100 与 800nm 一级(±1)精确重合，全部相容校准下同列，按规则保留双归属、不得双签；400 一级列52/84缺证。",
+      "resolution": "采用 H=790 滤片挡 800 族；回照行45 800二级不重合控制位 R12 在本次新校准全部可能列 133–135 上开/关双 32、ΔY=0≤0.02；R13 漏光正对照 133–135 开码185(ΔY=0.470706)；R14 独立罩版本在档。串级排除后，38/102(回照)与36/100(原卡)在本路线唯一属 400 二级，左右相反同级双像实见。",
+      "code_checks": {
+        "original_R5": "列36 开码185/关码32，ΔY=0.470706→actually_bright、列100 开码185/关码32，ΔY=0.470706→actually_bright",
+        "return_R11": "列38 开码185/关码32，ΔY=0.470706→actually_bright、列102 开码185/关码32，ΔY=0.470706→actually_bright",
+        "guided_R15": "列38 开码185/关码32，ΔY=0.470706→actually_bright、列102 开码185/关码32，ΔY=0.470706→actually_bright"
+      },
+      "lightbench_results": {
+        "read_row_R3": "82d01d3f8efd4fb1b0042f764d8da77a",
+        "shutter_R5": "305b60cdc1224d0a856c8ffdc9c3933b",
+        "return_R11_verified": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "control_R12_verified": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+        "leak_R13": "49f9bb2dafce4c149df8ee853a9e55c8",
+        "hood_R14": "9d886fc9ec2d417b8161741aae5d6547",
+        "guided_R15_verified": "fb3254ee606a4089b8b1344c772ec52a"
+      }
+    }
+  ],
+  "buckets": {
+    "signable": [
+      {
+        "line": "600 nm 一级",
+        "positions_original": "行32 列44(−)/92(+)",
+        "positions_return": "行32 列46/94",
+        "basis": "双边同级原像+全相容归属唯一；R11/R15 回照实亮复核；finding verified"
+      },
+      {
+        "line": "400 nm 二级",
+        "positions_original": "行32 列36(−2)/100(+2)",
+        "positions_return": "行32 列38/102",
+        "basis": "双边同级原像；原重合干扰800经R12挡控(+R13正对照+R14独立罩)排除；R11/R12/R15 verified"
+      }
+    ],
+    "pending_attribution": [
+      {
+        "candidate": "800 nm（可能波长，允许一级/二级）",
+        "positions": "行32 列36/100（一级±1，与400二级重合）；行45 列132 原卡未滤二级正级隔离控制(R8 开码185)；回照可能控制列133–135(R12 已挡/R13 漏光对照185)",
+        "disposition": "本卡 H=790 路线滤除 800，不签为独立线；保留可能归属与全部原片位置。若未来另开 H≥800 轮次，仍需为 800 找到不与400二级重合的双边同级证据后方可资格。"
+      }
+    ],
+    "missing_evidence": [
+      {
+        "item": "400 nm 一级双边",
+        "positions": "行32 列52(−1)/84(+1)",
+        "reading": "R3 原生行复读两列均码32（实测暗、无脊），任务登记亦明示缺证",
+        "note": "不影响400以二级资格成立"
+      },
+      {
+        "item": "600 nm 二级双边（允许级次但未登记脊）",
+        "positions": "行32 列20(−2)/116(+2)",
+        "reading": "R3 复读均码32"
+      },
+      {
+        "item": "800 nm 二级行32双边",
+        "positions": "行32 列4(−2)/132(+2)",
+        "reading": "行32 两列码32；800二级正级控制改在行45"
+      },
+      {
+        "item": "零级像",
+        "positions": "零位列68（原卡）/70（回照）",
+        "reading": "零级被屏上挡片挡住，无零级原像；零位由标定双边中点共同约束"
+      }
+    ]
+  },
+  "screen_three_way_register": {
+    "dark_measured": [
+      "所有关灯原照全栅码32（off0/offR/leak_off，9600/9600 support）",
+      "原卡行32：列20、52、68、84、116 码32（R3）",
+      "原卡行45 窗口131–137：仅132为185，其余码32（R4/R8）",
+      "回照行45 控制窗131–137：开/关两张全部码32（R12，ΔY=0）",
+      "漏光对照行45：131/132/136/137 码32，133–135 码185（R13）"
+    ],
+    "unmeasured_or_gap": [
+      "150x64 全部6张主帧 detector support=9600/9600，承诺/控制列均在栅内且两张都实见，无未测缺口。",
+      "独立罩版本 R14 照片全支持导入，行45列129–139 读到罩体码(rim 122 / fill 38)；随附独立罩掩码 188-independent-hood-mask.png（罩影区0、余255）单独存档并记 sha256。"
+    ],
+    "possible_aliasing": [
+      "行32 列36 与列100：400nm二级 与 800nm一级 切实重合（全相容校准包络逐点相同），登记为可能混叠；在挡控确认前不允许拆成两条独立实读。"
+    ]
+  },
+  "return_verification": {
+    "material": "新同格回照各实际亮脊整体右移2原列；暗码32、亮码185；帧见 evidence/frames",
+    "new_joint_calibration": {
+      "z0": 70.0,
+      "s": 25.0,
+      "results": [
+        "R9",
+        "R10"
+      ]
+    },
+    "promise_checks": {
+      "R11": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+      "R15_ledger_guided": "fb3254ee606a4089b8b1344c772ec52a",
+      "readings_row32_return": [
+        {
+          "x": 38,
+          "y": 32,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 46,
+          "y": 32,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 94,
+          "y": 32,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 102,
+          "y": 32,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        }
+      ]
+    },
+    "block_control": {
+      "result_R12": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+      "row": 45,
+      "window_cols": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "possible_cols_by_new_calibration_lp": [
+        133,
+        134,
+        135
+      ],
+      "lp_envelope": {
+        "col_min": 133.273,
+        "col_max": 134.727,
+        "integer_cols": [
+          133,
+          134,
+          135
+        ],
+        "window_brief": [
+          131,
+          137
+        ],
+        "leak_bright_cols": [
+          133,
+          134,
+          135
+        ],
+        "within_window": true
+      },
+      "readings": [
+        {
+          "x": 131,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 132,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 133,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 134,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 135,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 136,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 137,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        }
+      ],
+      "all_both_images_seen": true,
+      "max_switch_delta_linearY": 0.0,
+      "verdict": "blocked_confirmed_cascade_excluded"
+    },
+    "leak_positive_control": {
+      "result_R13": "49f9bb2dafce4c149df8ee853a9e55c8",
+      "bright_cols": [
+        133,
+        134,
+        135
+      ],
+      "readings": [
+        {
+          "x": 131,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 132,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 133,
+          "y": 45,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 134,
+          "y": 45,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 135,
+          "y": 45,
+          "on_code": 185,
+          "off_code": 32,
+          "on_linear": 0.48515,
+          "off_linear": 0.014444,
+          "delta_linear": 0.470706,
+          "switch_verdict": "actually_bright",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 136,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        },
+        {
+          "x": 137,
+          "y": 45,
+          "on_code": 32,
+          "off_code": 32,
+          "on_linear": 0.014444,
+          "off_linear": 0.014444,
+          "delta_linear": 0.0,
+          "switch_verdict": "blocked",
+          "on_original": true,
+          "off_original": true
+        }
+      ]
+    },
+    "independent_hood": {
+      "result_R14": "9d886fc9ec2d417b8161741aae5d6547",
+      "mask_file": "188-independent-hood-mask.png",
+      "mask_sha256": "059c7b7b11b7f067e4e9b09781e73656001946aaecb31f2bcf157a7d71ea4cdd"
+    },
+    "exit_rule_check": "若 R12 任一可能列开关差>0.02(仍亮)则退出400确认；实测全部ΔY=0，未触发退出；独立罩与照片范围证据齐全，无需留待核。"
+  },
+  "lightbench_record": {
+    "workspace_id": "6d55e1006f02477bb9c5a2a44bd0437a",
+    "workspace_title": "LightBench 教学灯箱谱线卡 GSB-188-19 · 滤片高端790nm",
+    "data_root": "/workspace/data",
+    "restored_root": "/workspace/data_restored",
+    "captures": {
+      "on0": {
+        "id": "ffd37b89e9b148f8b32cc2241ad90123",
+        "file": "188-card-original-on.png",
+        "sha256_png": "b98485782aa32fb1b70f3aa192b84c8bc731b814c5a084baf396663a3411bafc",
+        "valid_count": 9600
+      },
+      "off0": {
+        "id": "140680f0f32643948460cbd7245833b8",
+        "file": "188-card-original-off.png",
+        "sha256_png": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8",
+        "valid_count": 9600
+      },
+      "onR": {
+        "id": "a7c6ee2b74de4c1a9de701c1f5fd83a0",
+        "file": "188-card-return-on.png",
+        "sha256_png": "fe4c299bdb05f01273a175152064b5e39a943a6db552c6696f5dfe441714c320",
+        "valid_count": 9600
+      },
+      "offR": {
+        "id": "feec31be15bb461fa0d82c01b2be4d47",
+        "file": "188-card-return-off.png",
+        "sha256_png": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8",
+        "valid_count": 9600
+      },
+      "leak": {
+        "id": "ce53b97407fe42d1914f1f9d698bfc5e",
+        "file": "188-card-return-leak-on.png",
+        "sha256_png": "884825ed5b2aacaa753dda7d68059e0c7f579a14199efc7519070cc66c73cac1",
+        "valid_count": 9600
+      },
+      "hood": {
+        "id": "3d84460954b043769638fed5f629730c",
+        "file": "188-card-return-hood-on.png",
+        "sha256_png": "59ce636e01f25f2d4785979d090adabd314b98f25de0373d9d058374a797b24b",
+        "valid_count": 9600
+      }
+    },
+    "results": [
+      {
+        "rid": "R0",
+        "id": "9bf1bdc9300546819be48c213a4a6ed7",
+        "operation": "slit-ledger",
+        "captures": [
+          "on0"
+        ]
+      },
+      {
+        "rid": "R1",
+        "id": "e477b9461bef4585b3291608c9572484",
+        "operation": "screen-row",
+        "captures": [
+          "on0"
+        ]
+      },
+      {
+        "rid": "R2",
+        "id": "64b9b4252e244eae99dd03a36cd9363f",
+        "operation": "screen-row",
+        "captures": [
+          "on0"
+        ]
+      },
+      {
+        "rid": "R3",
+        "id": "82d01d3f8efd4fb1b0042f764d8da77a",
+        "operation": "screen-row",
+        "captures": [
+          "on0"
+        ]
+      },
+      {
+        "rid": "R4",
+        "id": "461336c3050e48dd9ec55b3505ab07f1",
+        "operation": "screen-row",
+        "captures": [
+          "on0"
+        ]
+      },
+      {
+        "rid": "R5",
+        "id": "305b60cdc1224d0a856c8ffdc9c3933b",
+        "operation": "screen-switch",
+        "captures": [
+          "on0",
+          "off0"
+        ]
+      },
+      {
+        "rid": "R6",
+        "id": "898d8841437846f09a0d701dd9b28935",
+        "operation": "screen-switch",
+        "captures": [
+          "on0",
+          "off0"
+        ]
+      },
+      {
+        "rid": "R7",
+        "id": "60d5af6cb1bd45c6b5c093cdc6b45db0",
+        "operation": "screen-switch",
+        "captures": [
+          "on0",
+          "off0"
+        ]
+      },
+      {
+        "rid": "R8",
+        "id": "167473b4c1154ea99f69a273c3edabdf",
+        "operation": "screen-switch",
+        "captures": [
+          "on0",
+          "off0"
+        ]
+      },
+      {
+        "rid": "R9",
+        "id": "438cf8fb913c46bca32d70aa1d17e584",
+        "operation": "screen-row",
+        "captures": [
+          "onR"
+        ]
+      },
+      {
+        "rid": "R10",
+        "id": "6f90dfe20c3247bd99e7192494567c6b",
+        "operation": "screen-row",
+        "captures": [
+          "onR"
+        ]
+      },
+      {
+        "rid": "R11",
+        "id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "operation": "screen-switch",
+        "captures": [
+          "onR",
+          "offR"
+        ]
+      },
+      {
+        "rid": "R12",
+        "id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+        "operation": "screen-switch",
+        "captures": [
+          "onR",
+          "offR"
+        ]
+      },
+      {
+        "rid": "R13",
+        "id": "49f9bb2dafce4c149df8ee853a9e55c8",
+        "operation": "screen-switch",
+        "captures": [
+          "leak",
+          "offR"
+        ]
+      },
+      {
+        "rid": "R15",
+        "id": "fb3254ee606a4089b8b1344c772ec52a",
+        "operation": "screen-switch",
+        "captures": [
+          "onR",
+          "offR"
+        ]
+      },
+      {
+        "rid": "R14",
+        "id": "9d886fc9ec2d417b8161741aae5d6547",
+        "operation": "screen-row",
+        "captures": [
+          "hood"
+        ]
+      }
+    ],
+    "verified_findings": [
+      {
+        "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "status": "verified",
+        "revision": 1,
+        "reviewer": "LB-188-19",
+        "eligibility": true
+      },
+      {
+        "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+        "status": "verified",
+        "revision": 1,
+        "reviewer": "LB-188-19",
+        "eligibility": true
+      },
+      {
+        "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+        "status": "verified",
+        "revision": 1,
+        "reviewer": "LB-188-19",
+        "eligibility": true
+      }
+    ],
+    "spots": [
+      {
+        "capture": "onR",
+        "spot_id": "f46eb502424347e7a2b16c80e2a6bcdb",
+        "x": 102,
+        "y": 32,
+        "title": "卡188-19·400nm二级+侧回照脊",
+        "valid": 1
+      },
+      {
+        "capture": "onR",
+        "spot_id": "bfefd1cb37774b489d18d6916587043b",
+        "x": 46,
+        "y": 32,
+        "title": "卡188-19·600nm一级-侧回照脊",
+        "valid": 1
+      },
+      {
+        "capture": "onR",
+        "spot_id": "4b9dd64da81544658982d5afa1bd2cad",
+        "x": 134,
+        "y": 45,
+        "title": "卡188-19·800二级隔离控制位(新校准全部可能列133-135)",
+        "valid": 1
+      },
+      {
+        "capture": "on0",
+        "spot_id": "c3fcbf7254d0455cadb4f6a2940e6b21",
+        "x": 100,
+        "y": 32,
+        "title": "原卡可能混叠峰·列100",
+        "valid": 1
+      }
+    ],
+    "reopen": {
+      "result_count": 16,
+      "all_reproduce_match": true,
+      "details": [
+        {
+          "rid_match": "R12",
+          "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+          "operation": "screen-switch",
+          "review_status": "verified",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R8",
+          "result_id": "167473b4c1154ea99f69a273c3edabdf",
+          "operation": "screen-switch",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R5",
+          "result_id": "305b60cdc1224d0a856c8ffdc9c3933b",
+          "operation": "screen-switch",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R9",
+          "result_id": "438cf8fb913c46bca32d70aa1d17e584",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R4",
+          "result_id": "461336c3050e48dd9ec55b3505ab07f1",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R13",
+          "result_id": "49f9bb2dafce4c149df8ee853a9e55c8",
+          "operation": "screen-switch",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R7",
+          "result_id": "60d5af6cb1bd45c6b5c093cdc6b45db0",
+          "operation": "screen-switch",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R2",
+          "result_id": "64b9b4252e244eae99dd03a36cd9363f",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R10",
+          "result_id": "6f90dfe20c3247bd99e7192494567c6b",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R3",
+          "result_id": "82d01d3f8efd4fb1b0042f764d8da77a",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R6",
+          "result_id": "898d8841437846f09a0d701dd9b28935",
+          "operation": "screen-switch",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R11",
+          "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+          "operation": "screen-switch",
+          "review_status": "verified",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R0",
+          "result_id": "9bf1bdc9300546819be48c213a4a6ed7",
+          "operation": "slit-ledger",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R14",
+          "result_id": "9d886fc9ec2d417b8161741aae5d6547",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R1",
+          "result_id": "e477b9461bef4585b3291608c9572484",
+          "operation": "screen-row",
+          "review_status": "unreviewed",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        },
+        {
+          "rid_match": "R15",
+          "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+          "operation": "screen-switch",
+          "review_status": "verified",
+          "reproduce_match": true,
+          "report_match": true,
+          "planes_match": true,
+          "eligibility": true
+        }
+      ]
+    },
+    "exchange_bundle": {
+      "zip_path": "/workspace/evidence/lightbench-188-19-exchange.zip",
+      "zip_bytes": 44226,
+      "sha256": "3022d5af906cfd23bf68119e23b4226db4b5f6c5c1b4c3fbd6d71b454049aec5",
+      "schema": "lightbench-survey-exchange-v1",
+      "survey_title": "LightBench 教学灯箱谱线卡 GSB-188-19 · 滤片高端790nm",
+      "captures_in_bundle": 6,
+      "results_in_bundle": 16,
+      "restored": {
+        "workspace_id": "a8436c713cab47ae82fac240e65d3e38",
+        "captures": 6,
+        "results": 16,
+        "checksum": "3022d5af906cfd23bf68119e23b4226db4b5f6c5c1b4c3fbd6d71b454049aec5",
+        "first_result_verified": true
+      }
+    }
+  },
+  "evidence_files": [
+    {
+      "name": "188-card-original-on.png",
+      "path": "/workspace/evidence/frames/188-card-original-on.png",
+      "bytes": 225,
+      "sha256": "b98485782aa32fb1b70f3aa192b84c8bc731b814c5a084baf396663a3411bafc"
+    },
+    {
+      "name": "188-card-original-off.png",
+      "path": "/workspace/evidence/frames/188-card-original-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-on.png",
+      "bytes": 218,
+      "sha256": "fe4c299bdb05f01273a175152064b5e39a943a6db552c6696f5dfe441714c320"
+    },
+    {
+      "name": "188-card-return-off.png",
+      "path": "/workspace/evidence/frames/188-card-return-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-leak-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-leak-on.png",
+      "bytes": 233,
+      "sha256": "884825ed5b2aacaa753dda7d68059e0c7f579a14199efc7519070cc66c73cac1"
+    },
+    {
+      "name": "188-card-return-leak-off.png",
+      "path": "/workspace/evidence/frames/188-card-return-leak-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-hood-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-hood-on.png",
+      "bytes": 254,
+      "sha256": "59ce636e01f25f2d4785979d090adabd314b98f25de0373d9d058374a797b24b"
+    },
+    {
+      "name": "188-independent-hood-mask.png",
+      "path": "/workspace/evidence/frames/188-independent-hood-mask.png",
+      "bytes": 137,
+      "sha256": "059c7b7b11b7f067e4e9b09781e73656001946aaecb31f2bcf157a7d71ea4cdd"
+    },
+    {
+      "name": "manifest.json",
+      "path": "/workspace/evidence/manifest.json"
+    },
+    {
+      "name": "analysis.json",
+      "path": "/workspace/card/analysis.json"
+    },
+    {
+      "name": "workflow_record.json",
+      "path": "/workspace/card/workflow_record.json"
+    },
+    {
+      "name": "spectral_card.json",
+      "path": "/workspace/spectral_card.json"
+    },
+    {
+      "name": "spectral_card.md",
+      "path": "/workspace/spectral_card.md"
+    }
+  ],
+  "reproduction": {
+    "scripts_dir": "/home/node/lb188/scripts (copied to /workspace/evidence/scripts)",
+    "commands": [
+      "python3 /home/node/lb188/scripts/build_frames.py",
+      "python3 /home/node/lb188/scripts/analyze.py",
+      "python3 /home/node/lb188/scripts/run_workflow.py",
+      "python3 /home/node/lb188/scripts/write_card.py",
+      "LIGHTBENCH_DATA=/workspace/data LIGHTBENCH_PORT=8271 python3 -m lightbench.web  # http://127.0.0.1:8271"
+    ]
+  }
+}

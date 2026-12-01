@@ -1,0 +1,523 @@
+{
+  "raster": {
+    "width": 150,
+    "height": 64
+  },
+  "codes": {
+    "dark": 32,
+    "bright": 185
+  },
+  "files": [
+    {
+      "name": "188-card-original-on.png",
+      "path": "/workspace/evidence/frames/188-card-original-on.png",
+      "bytes": 225,
+      "sha256": "b98485782aa32fb1b70f3aa192b84c8bc731b814c5a084baf396663a3411bafc"
+    },
+    {
+      "name": "188-card-original-off.png",
+      "path": "/workspace/evidence/frames/188-card-original-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-on.png",
+      "bytes": 218,
+      "sha256": "fe4c299bdb05f01273a175152064b5e39a943a6db552c6696f5dfe441714c320"
+    },
+    {
+      "name": "188-card-return-off.png",
+      "path": "/workspace/evidence/frames/188-card-return-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-leak-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-leak-on.png",
+      "bytes": 233,
+      "sha256": "884825ed5b2aacaa753dda7d68059e0c7f579a14199efc7519070cc66c73cac1"
+    },
+    {
+      "name": "188-card-return-leak-off.png",
+      "path": "/workspace/evidence/frames/188-card-return-leak-off.png",
+      "bytes": 178,
+      "sha256": "417ffb4617416214f62c6f90c8f23d5655d3858025360dd8c7e56dbbe6f123a8"
+    },
+    {
+      "name": "188-card-return-hood-on.png",
+      "path": "/workspace/evidence/frames/188-card-return-hood-on.png",
+      "bytes": 254,
+      "sha256": "59ce636e01f25f2d4785979d090adabd314b98f25de0373d9d058374a797b24b"
+    },
+    {
+      "name": "188-independent-hood-mask.png",
+      "path": "/workspace/evidence/frames/188-independent-hood-mask.png",
+      "bytes": 137,
+      "sha256": "059c7b7b11b7f067e4e9b09781e73656001946aaecb31f2bcf157a7d71ea4cdd"
+    }
+  ],
+  "checks": [
+    {
+      "check": "orig ridge (12,50)",
+      "file": "188-card-original-on.png",
+      "x": 50,
+      "y": 12,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (12,86)",
+      "file": "188-card-original-on.png",
+      "x": 86,
+      "y": 12,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (18,46)",
+      "file": "188-card-original-on.png",
+      "x": 46,
+      "y": 18,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (18,90)",
+      "file": "188-card-original-on.png",
+      "x": 90,
+      "y": 18,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (32,36)",
+      "file": "188-card-original-on.png",
+      "x": 36,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (32,44)",
+      "file": "188-card-original-on.png",
+      "x": 44,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (32,92)",
+      "file": "188-card-original-on.png",
+      "x": 92,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (32,100)",
+      "file": "188-card-original-on.png",
+      "x": 100,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig ridge (45,132)",
+      "file": "188-card-original-on.png",
+      "x": 132,
+      "y": 45,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (32,52)",
+      "file": "188-card-original-on.png",
+      "x": 52,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (32,84)",
+      "file": "188-card-original-on.png",
+      "x": 84,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (32,20)",
+      "file": "188-card-original-on.png",
+      "x": 20,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (32,116)",
+      "file": "188-card-original-on.png",
+      "x": 116,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (32,68)",
+      "file": "188-card-original-on.png",
+      "x": 68,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (45,131)",
+      "file": "188-card-original-on.png",
+      "x": 131,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (45,133)",
+      "file": "188-card-original-on.png",
+      "x": 133,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (45,135)",
+      "file": "188-card-original-on.png",
+      "x": 135,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "orig dark anchor (45,137)",
+      "file": "188-card-original-on.png",
+      "x": 137,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "off frame dark 188-card-original-off.png",
+      "file": "188-card-original-off.png",
+      "x": 75,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "off frame dark 188-card-return-off.png",
+      "file": "188-card-return-off.png",
+      "x": 75,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "off frame dark 188-card-return-leak-off.png",
+      "file": "188-card-return-leak-off.png",
+      "x": 75,
+      "y": 32,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (12,52)",
+      "file": "188-card-return-on.png",
+      "x": 52,
+      "y": 12,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (12,88)",
+      "file": "188-card-return-on.png",
+      "x": 88,
+      "y": 12,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (18,48)",
+      "file": "188-card-return-on.png",
+      "x": 48,
+      "y": 18,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (18,92)",
+      "file": "188-card-return-on.png",
+      "x": 92,
+      "y": 18,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (32,38)",
+      "file": "188-card-return-on.png",
+      "x": 38,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (32,46)",
+      "file": "188-card-return-on.png",
+      "x": 46,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (32,94)",
+      "file": "188-card-return-on.png",
+      "x": 94,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return shifted ridge (32,102)",
+      "file": "188-card-return-on.png",
+      "x": 102,
+      "y": 32,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col131 on",
+      "file": "188-card-return-on.png",
+      "x": 131,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col131 off",
+      "file": "188-card-return-off.png",
+      "x": 131,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col132 on",
+      "file": "188-card-return-on.png",
+      "x": 132,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col132 off",
+      "file": "188-card-return-off.png",
+      "x": 132,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col133 on",
+      "file": "188-card-return-on.png",
+      "x": 133,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col133 off",
+      "file": "188-card-return-off.png",
+      "x": 133,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col134 on",
+      "file": "188-card-return-on.png",
+      "x": 134,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col134 off",
+      "file": "188-card-return-off.png",
+      "x": 134,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col135 on",
+      "file": "188-card-return-on.png",
+      "x": 135,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col135 off",
+      "file": "188-card-return-off.png",
+      "x": 135,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col136 on",
+      "file": "188-card-return-on.png",
+      "x": 136,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col136 off",
+      "file": "188-card-return-off.png",
+      "x": 136,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col137 on",
+      "file": "188-card-return-on.png",
+      "x": 137,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "return blocked control row45 col137 off",
+      "file": "188-card-return-off.png",
+      "x": 137,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "leak bright row45 col133",
+      "file": "188-card-return-leak-on.png",
+      "x": 133,
+      "y": 45,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "leak bright row45 col134",
+      "file": "188-card-return-leak-on.png",
+      "x": 134,
+      "y": 45,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "leak bright row45 col135",
+      "file": "188-card-return-leak-on.png",
+      "x": 135,
+      "y": 45,
+      "expected_code": 185,
+      "read_code": 185,
+      "ok": true
+    },
+    {
+      "check": "leak window edge dark row45 col131",
+      "file": "188-card-return-leak-on.png",
+      "x": 131,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "leak window edge dark row45 col132",
+      "file": "188-card-return-leak-on.png",
+      "x": 132,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "leak window edge dark row45 col136",
+      "file": "188-card-return-leak-on.png",
+      "x": 136,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "leak window edge dark row45 col137",
+      "file": "188-card-return-leak-on.png",
+      "x": 137,
+      "y": 45,
+      "expected_code": 32,
+      "read_code": 32,
+      "ok": true
+    },
+    {
+      "check": "hood cover at (45,134)",
+      "file": "188-card-return-hood-on.png",
+      "x": 134,
+      "y": 45,
+      "expected_code": 38,
+      "read_code": 38,
+      "ok": true
+    }
+  ],
+  "all_checks_ok": true,
+  "check_count": 51
+}

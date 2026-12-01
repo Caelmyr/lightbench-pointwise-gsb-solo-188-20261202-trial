@@ -1,0 +1,1358 @@
+{
+  "workspace_id": "6d55e1006f02477bb9c5a2a44bd0437a",
+  "data_root": "/workspace/data",
+  "captures": {
+    "on0": {
+      "id": "ffd37b89e9b148f8b32cc2241ad90123",
+      "file": "188-card-original-on.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "9d21db8d611bb765db48e9239e14c7fd7230c812ac5fab1aa155265865d4b9a3",
+      "name": "GSB188 原卡同成像·标定+工作灯开灯原照 (150x64, 行12/18/32/45)"
+    },
+    "off0": {
+      "id": "140680f0f32643948460cbd7245833b8",
+      "file": "188-card-original-off.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "c998fcc1623fe0d3e749488a463db75d295d8b022ca35dcb30a5beb6a8a71823",
+      "name": "GSB188 原卡同格·标定+工作灯关灯原照 (暗码32)"
+    },
+    "onR": {
+      "id": "a7c6ee2b74de4c1a9de701c1f5fd83a0",
+      "file": "188-card-return-on.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "68f4984ede27e94a1218a4fabc7a63c4a83f86c7d29e0d56e9a354fedf145935",
+      "name": "GSB188 复拍同格开灯原照·各亮脊整体右移2列·H=790滤片 (行45控制位已挡)"
+    },
+    "offR": {
+      "id": "feec31be15bb461fa0d82c01b2be4d47",
+      "file": "188-card-return-off.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "c998fcc1623fe0d3e749488a463db75d295d8b022ca35dcb30a5beb6a8a71823",
+      "name": "GSB188 复拍同格关灯原照 (暗码32)"
+    },
+    "leak": {
+      "id": "ce53b97407fe42d1914f1f9d698bfc5e",
+      "file": "188-card-return-leak-on.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "3f804d1810b0e7bd0ed4849443206509e9add351ae547fe80899cdca9d869729",
+      "name": "GSB188 复拍·行45列133-135码185漏光/正对照材料 (其余脊随+2)"
+    },
+    "hood": {
+      "id": "3d84460954b043769638fed5f629730c",
+      "file": "188-card-return-hood-on.png",
+      "width": 150,
+      "height": 64,
+      "valid_count": 9600,
+      "frame_hash": "eb2b1bc0f3fcc5467a76a0239c3ec169bc515f3d0766bf372b6058f5f4eca937",
+      "name": "GSB188 复拍·行45控制位独立罩遮住版本 (附独立罩掩码)",
+      "independent_mask": {
+        "file": "188-independent-hood-mask.png",
+        "bytes": 137,
+        "sha256": "059c7b7b11b7f067e4e9b09781e73656001946aaecb31f2bcf157a7d71ea4cdd"
+      }
+    }
+  },
+  "results": [
+    {
+      "rid": "R0",
+      "result_id": "9bf1bdc9300546819be48c213a4a6ed7",
+      "operation": "slit-ledger",
+      "captures": [
+        "on0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "station_rows": [
+          12,
+          18,
+          32,
+          45
+        ],
+        "slit_columns": [
+          50,
+          86,
+          46,
+          90,
+          36,
+          44,
+          92,
+          100,
+          132
+        ],
+        "screen_row": 32,
+        "screen_columns": [
+          36,
+          44,
+          92,
+          100
+        ],
+        "open_byte_floor": 155,
+        "selected_seat": 1
+      },
+      "title": "Optical slit ledger",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R1",
+      "result_id": "e477b9461bef4585b3291608c9572484",
+      "operation": "screen-row",
+      "captures": [
+        "on0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 12
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R2",
+      "result_id": "64b9b4252e244eae99dd03a36cd9363f",
+      "operation": "screen-row",
+      "captures": [
+        "on0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 18
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R3",
+      "result_id": "82d01d3f8efd4fb1b0042f764d8da77a",
+      "operation": "screen-row",
+      "captures": [
+        "on0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 32
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R4",
+      "result_id": "461336c3050e48dd9ec55b3505ab07f1",
+      "operation": "screen-row",
+      "captures": [
+        "on0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 45
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R5",
+      "result_id": "305b60cdc1224d0a856c8ffdc9c3933b",
+      "operation": "screen-switch",
+      "captures": [
+        "on0",
+        "off0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 32,
+        "screen_columns": [
+          36,
+          44,
+          92,
+          100
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R6",
+      "result_id": "898d8841437846f09a0d701dd9b28935",
+      "operation": "screen-switch",
+      "captures": [
+        "on0",
+        "off0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 12,
+        "screen_columns": [
+          50,
+          86
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R7",
+      "result_id": "60d5af6cb1bd45c6b5c093cdc6b45db0",
+      "operation": "screen-switch",
+      "captures": [
+        "on0",
+        "off0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 18,
+        "screen_columns": [
+          46,
+          90
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R8",
+      "result_id": "167473b4c1154ea99f69a273c3edabdf",
+      "operation": "screen-switch",
+      "captures": [
+        "on0",
+        "off0"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 45,
+        "screen_columns": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R9",
+      "result_id": "438cf8fb913c46bca32d70aa1d17e584",
+      "operation": "screen-row",
+      "captures": [
+        "onR"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 12
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R10",
+      "result_id": "6f90dfe20c3247bd99e7192494567c6b",
+      "operation": "screen-row",
+      "captures": [
+        "onR"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "row": 18
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R11",
+      "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+      "operation": "screen-switch",
+      "captures": [
+        "onR",
+        "offR"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 32,
+        "screen_columns": [
+          38,
+          46,
+          94,
+          102
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R12",
+      "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+      "operation": "screen-switch",
+      "captures": [
+        "onR",
+        "offR"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 45,
+        "screen_columns": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R13",
+      "result_id": "49f9bb2dafce4c149df8ee853a9e55c8",
+      "operation": "screen-switch",
+      "captures": [
+        "leak",
+        "offR"
+      ],
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            149,
+            63
+          ]
+        ],
+        "screen_row": 45,
+        "screen_columns": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137
+        ]
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R15",
+      "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+      "operation": "screen-switch",
+      "captures": [
+        "onR",
+        "offR"
+      ],
+      "params": {
+        "slit_finding": {
+          "bounds_xyxy": [
+            0,
+            0,
+            149,
+            63
+          ],
+          "grid": [
+            64,
+            150
+          ],
+          "orientation": "upright",
+          "source_scale_mm": 0.1,
+          "station_rows": [
+            12,
+            18,
+            32,
+            45
+          ],
+          "slit_columns": [
+            36,
+            44,
+            46,
+            50,
+            86,
+            90,
+            92,
+            100,
+            132
+          ],
+          "selected_seat": 1,
+          "screen_row": 32,
+          "screen_columns": [
+            38,
+            46,
+            94,
+            102
+          ],
+          "open_byte_floor": 155
+        }
+      },
+      "title": "Screen shutter check",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    },
+    {
+      "rid": "R14",
+      "result_id": "9d886fc9ec2d417b8161741aae5d6547",
+      "operation": "screen-row",
+      "captures": [
+        "hood"
+      ],
+      "params": {
+        "points": [
+          [
+            120,
+            40
+          ],
+          [
+            145,
+            50
+          ]
+        ],
+        "row": 45
+      },
+      "title": "Native screen row",
+      "created_at": "2026-12-01T18:28:23+00:00"
+    }
+  ],
+  "switch_checks": {
+    "R5_orig_work_row32": [
+      {
+        "x": 36,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 44,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 92,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 100,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R6_orig_cal450_row12": [
+      {
+        "x": 50,
+        "y": 12,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 86,
+        "y": 12,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R7_orig_cal550_row18": [
+      {
+        "x": 46,
+        "y": 18,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 90,
+        "y": 18,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R8_orig_ctrl_row45": [
+      {
+        "x": 131,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 132,
+        "y": 45,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 133,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 134,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 135,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 136,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 137,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R11_return_work_row32": [
+      {
+        "x": 38,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 46,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 94,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 102,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R12_return_ctrl_row45_block": [
+      {
+        "x": 131,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 132,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 133,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 134,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 135,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 136,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 137,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R13_return_leak_row45": [
+      {
+        "x": 131,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 132,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 133,
+        "y": 45,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 134,
+        "y": 45,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 135,
+        "y": 45,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 136,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 137,
+        "y": 45,
+        "on_code": 32,
+        "off_code": 32,
+        "on_linear": 0.014444,
+        "off_linear": 0.014444,
+        "delta_linear": 0.0,
+        "switch_verdict": "blocked",
+        "on_original": true,
+        "off_original": true
+      }
+    ],
+    "R15_ledger_guided_return_row32": [
+      {
+        "x": 38,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 46,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 94,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      },
+      {
+        "x": 102,
+        "y": 32,
+        "on_code": 185,
+        "off_code": 32,
+        "on_linear": 0.48515,
+        "off_linear": 0.014444,
+        "delta_linear": 0.470706,
+        "switch_verdict": "actually_bright",
+        "on_original": true,
+        "off_original": true
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+      "record": {
+        "id": "813dd2271d96407bab5ce91c9b268bdd",
+        "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "previous": null,
+        "status": "verified",
+        "reviewer": "LB-188-19",
+        "note": "Verify finding：回照同格Screen shutter check核原卡承诺的真实双边工作脊——行32列38/46/94/102开灯码均185、关灯码32，开关差dY≈0.47≥0.10实亮；新标定(z0'=70,s'=25)下46/94唯一属600一级，38/102在H=790滤片且行45控制证挡后唯一属400二级。卡：/workspace/spectral_card.md。",
+        "recorded_at": "2026-12-01T18:28:23+00:00",
+        "revision": 1
+      },
+      "eligibility": {
+        "eligible": true,
+        "evidence_revision": "6b1dc36774e0c58e56e58506936164b70f0a868a669cd3beecea7507a9e7f9bd",
+        "reason": "This saved finding has enough original evidence to be accepted."
+      }
+    },
+    {
+      "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+      "record": {
+        "id": "cae2bca56301414fa7ecca5555334c6f",
+        "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+        "previous": null,
+        "status": "verified",
+        "reviewer": "LB-188-19",
+        "note": "Verify finding：行45列131-137(新校准全部可能控制列133-135)开/关两张均实见且原码32/32、dY=0≤0.02已挡；漏光对照列133-135开码185(dY≈0.47)证明该位可亮；独立罩版本R14在档。排除800二级/一级串级，支持400二级独立读数确认。",
+        "recorded_at": "2026-12-01T18:28:23+00:00",
+        "revision": 1
+      },
+      "eligibility": {
+        "eligible": true,
+        "evidence_revision": "35bf4e4a0e369b355559308e11d78401a177314b071380a7a50a03a663fd74a8",
+        "reason": "This saved finding has enough original evidence to be accepted."
+      }
+    },
+    {
+      "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+      "record": {
+        "id": "af61a43bf211450998accaa9190d5aa6",
+        "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+        "previous": null,
+        "status": "verified",
+        "reviewer": "LB-188-19",
+        "note": "Verify finding：Screen shutter check 经 R0 光缝台账选回同一张卡(同150x64栅、upright、0.1mm/px、bounds[0,0,149,63])与本次复拍同格开灯/关灯原照；标记点按本次标定脊共同约束重定位为行32列38/46/94/102(不沿用旧列36/44/92/100)，四点 dY≈0.471 均实亮，与R11一致，原卡承诺的真实双边工作脊复拍兑现。",
+        "recorded_at": "2026-12-01T18:28:23+00:00",
+        "revision": 1
+      },
+      "eligibility": {
+        "eligible": true,
+        "evidence_revision": "9bad4dd8d27240ad233eebf9e96e2216747a9fadfc4c4730e07ebb50d2b0db9f",
+        "reason": "This saved finding has enough original evidence to be accepted."
+      }
+    }
+  ],
+  "spots": [
+    {
+      "capture": "onR",
+      "spot_id": "f46eb502424347e7a2b16c80e2a6bcdb",
+      "x": 102,
+      "y": 32,
+      "title": "卡188-19·400nm二级+侧回照脊",
+      "valid": 1
+    },
+    {
+      "capture": "onR",
+      "spot_id": "bfefd1cb37774b489d18d6916587043b",
+      "x": 46,
+      "y": 32,
+      "title": "卡188-19·600nm一级-侧回照脊",
+      "valid": 1
+    },
+    {
+      "capture": "onR",
+      "spot_id": "4b9dd64da81544658982d5afa1bd2cad",
+      "x": 134,
+      "y": 45,
+      "title": "卡188-19·800二级隔离控制位(新校准全部可能列133-135)",
+      "valid": 1
+    },
+    {
+      "capture": "on0",
+      "spot_id": "c3fcbf7254d0455cadb4f6a2940e6b21",
+      "x": 100,
+      "y": 32,
+      "title": "原卡可能混叠峰·列100",
+      "valid": 1
+    }
+  ],
+  "reopen": {
+    "workspace_title": "LightBench 教学灯箱谱线卡 GSB-188-19 · 滤片高端790nm",
+    "result_count": 16,
+    "captures": 6,
+    "results": [
+      {
+        "rid_match": "R12",
+        "result_id": "0bc1463a86774d2ba2b38e8bf3b99f4c",
+        "operation": "screen-switch",
+        "review_status": "verified",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R8",
+        "result_id": "167473b4c1154ea99f69a273c3edabdf",
+        "operation": "screen-switch",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R5",
+        "result_id": "305b60cdc1224d0a856c8ffdc9c3933b",
+        "operation": "screen-switch",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R9",
+        "result_id": "438cf8fb913c46bca32d70aa1d17e584",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R4",
+        "result_id": "461336c3050e48dd9ec55b3505ab07f1",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R13",
+        "result_id": "49f9bb2dafce4c149df8ee853a9e55c8",
+        "operation": "screen-switch",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R7",
+        "result_id": "60d5af6cb1bd45c6b5c093cdc6b45db0",
+        "operation": "screen-switch",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R2",
+        "result_id": "64b9b4252e244eae99dd03a36cd9363f",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R10",
+        "result_id": "6f90dfe20c3247bd99e7192494567c6b",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R3",
+        "result_id": "82d01d3f8efd4fb1b0042f764d8da77a",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R6",
+        "result_id": "898d8841437846f09a0d701dd9b28935",
+        "operation": "screen-switch",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R11",
+        "result_id": "8ff1e031bc924cb7ba9cd4e37e71c2fb",
+        "operation": "screen-switch",
+        "review_status": "verified",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R0",
+        "result_id": "9bf1bdc9300546819be48c213a4a6ed7",
+        "operation": "slit-ledger",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R14",
+        "result_id": "9d886fc9ec2d417b8161741aae5d6547",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R1",
+        "result_id": "e477b9461bef4585b3291608c9572484",
+        "operation": "screen-row",
+        "review_status": "unreviewed",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      },
+      {
+        "rid_match": "R15",
+        "result_id": "fb3254ee606a4089b8b1344c772ec52a",
+        "operation": "screen-switch",
+        "review_status": "verified",
+        "reproduce_match": true,
+        "report_match": true,
+        "planes_match": true,
+        "eligibility": true
+      }
+    ]
+  },
+  "exchange": {
+    "zip_path": "/workspace/evidence/lightbench-188-19-exchange.zip",
+    "zip_bytes": 44226,
+    "sha256": "3022d5af906cfd23bf68119e23b4226db4b5f6c5c1b4c3fbd6d71b454049aec5",
+    "schema": "lightbench-survey-exchange-v1",
+    "survey_title": "LightBench 教学灯箱谱线卡 GSB-188-19 · 滤片高端790nm",
+    "captures_in_bundle": 6,
+    "results_in_bundle": 16,
+    "restored": {
+      "workspace_id": "a8436c713cab47ae82fac240e65d3e38",
+      "captures": 6,
+      "results": 16,
+      "checksum": "3022d5af906cfd23bf68119e23b4226db4b5f6c5c1b4c3fbd6d71b454049aec5",
+      "first_result_verified": true
+    }
+  },
+  "ledger": {
+    "result_id": "9bf1bdc9300546819be48c213a4a6ed7",
+    "stations": [
+      {
+        "station": "entrance",
+        "row": 12,
+        "open_columns": [
+          50,
+          86
+        ]
+      },
+      {
+        "station": "seat_a",
+        "row": 18,
+        "open_columns": [
+          46,
+          90
+        ]
+      },
+      {
+        "station": "seat_b",
+        "row": 32,
+        "open_columns": [
+          36,
+          44,
+          92,
+          100
+        ]
+      },
+      {
+        "station": "exit",
+        "row": 45,
+        "open_columns": [
+          132
+        ]
+      }
+    ],
+    "guidance": {
+      "bounds_xyxy": [
+        0,
+        0,
+        149,
+        63
+      ],
+      "grid": [
+        64,
+        150
+      ],
+      "orientation": "upright",
+      "source_scale_mm": 0.1,
+      "station_rows": [
+        12,
+        18,
+        32,
+        45
+      ],
+      "slit_columns": [
+        36,
+        44,
+        46,
+        50,
+        86,
+        90,
+        92,
+        100,
+        132
+      ],
+      "selected_seat": 1,
+      "screen_row": 32,
+      "screen_columns": [
+        36,
+        44,
+        92,
+        100
+      ],
+      "open_byte_floor": 155
+    },
+    "open_byte_floor": 155
+  }
+}

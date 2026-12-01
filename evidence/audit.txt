@@ -1,0 +1,52 @@
+GSB-188-19 final audit
+total=50 pass=50 fail=0
+PASS  orig common fit z=68 s=25  z=68.0 s=25.0
+PASS  return common fit z'=70 s'=25  
+PASS  all orig residuals <=0.25  
+PASS  return control possible integer cols 133-135  [133, 134, 135]
+PASS  control envelope inside brief window 131-137  
+PASS  adopted filter H=790 in (600,800), >=550, <=820  
+PASS  card workspace exists in store  LightBench 教学灯箱谱线卡 GSB-188-19 · 滤片高端790n
+PASS  card lists 16 results, store has 16  card=16 db=16
+PASS  result R0 id/operation match  
+PASS  result R1 id/operation match  
+PASS  result R2 id/operation match  
+PASS  result R3 id/operation match  
+PASS  result R4 id/operation match  
+PASS  result R5 id/operation match  
+PASS  result R6 id/operation match  
+PASS  result R7 id/operation match  
+PASS  result R8 id/operation match  
+PASS  result R9 id/operation match  
+PASS  result R10 id/operation match  
+PASS  result R11 id/operation match  
+PASS  result R12 id/operation match  
+PASS  result R13 id/operation match  
+PASS  result R15 id/operation match  
+PASS  result R14 id/operation match  
+PASS  three verified findings  
+PASS  review verified in DB for 8ff1e031  verified
+PASS  reproduce match 8ff1e031  report=True planes=True
+PASS  review verified in DB for 0bc1463a  verified
+PASS  reproduce match 0bc1463a  report=True planes=True
+PASS  review verified in DB for fb3254ee  verified
+PASS  reproduce match fb3254ee  report=True planes=True
+PASS  six captures in store  
+PASS  capture on0 stored + PNG sha matches card  188-card-original-on.png
+PASS  capture off0 stored + PNG sha matches card  188-card-original-off.png
+PASS  capture onR stored + PNG sha matches card  188-card-return-on.png
+PASS  capture offR stored + PNG sha matches card  188-card-return-off.png
+PASS  capture leak stored + PNG sha matches card  188-card-return-leak-on.png
+PASS  capture hood stored + PNG sha matches card  188-card-return-hood-on.png
+PASS  manifest 51 anchor checks all ok  51 checks
+PASS  exchange zip exists and nonempty  44226 bytes
+PASS  restored root has 6/16 survey  
+PASS  deliverable exists: spectral_card.md  
+PASS  deliverable exists: spectral_card.json  
+PASS  deliverable exists: evidence/manifest.json  
+PASS  deliverable exists: card/analysis.json  
+PASS  deliverable exists: card/workflow_record.json  
+PASS  three buckets populated  
+PASS  no double-sign of coincidence: 36/100 carry two attributions  
+PASS  R12 control all possible cols blocked dY=0  
+PASS  R13 leak bright exactly 133-135  
